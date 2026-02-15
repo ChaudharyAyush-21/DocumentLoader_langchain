@@ -1,0 +1,7 @@
+from langchain_community.document_loaders import CSVLoader
+loader = CSVLoader('heart.csv')
+
+doc = loader.load()
+print(len(doc))
+print(doc[0].page_content)
+print(doc[0].metadata)
